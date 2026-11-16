@@ -1,0 +1,7 @@
+{
+  "buildCommand": "node blog-src/build.mjs --src content/blog --out .",
+  "outputDirectory": ".",
+  "headers": [
+    { "source": "/admin/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
+  ]
+}

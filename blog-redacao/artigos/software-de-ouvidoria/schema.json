@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sercliente.com/#organization",
+      "name": "S.E.R. Cliente",
+      "url": "https://www.sercliente.com/",
+      "logo": "https://www.sercliente.com/lp/assets/brand/ser-cliente-logo.png",
+      "description": "Plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati.",
+      "founder": { "@id": "https://www.sercliente.com/#daniela-fantinati" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sercliente.com/#daniela-fantinati",
+      "name": "Daniela Fantinati",
+      "jobTitle": "Fundadora e CEO",
+      "worksFor": { "@id": "https://www.sercliente.com/#organization" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.sercliente.com/blog/software-de-ouvidoria/#article",
+      "headline": "Melhores softwares de ouvidoria em 2027: comparativo e como escolher",
+      "description": "Compare os melhores softwares de ouvidoria de 2027: 10 critérios de escolha, tabela comparativa e quando usar ouvidoria, helpdesk ou plataforma de NPS.",
+      "inLanguage": "pt-BR",
+      "mainEntityOfPage": "https://www.sercliente.com/blog/software-de-ouvidoria/",
+      "author": { "@id": "https://www.sercliente.com/#organization" },
+      "publisher": { "@id": "https://www.sercliente.com/#organization" },
+      "datePublished": "PREENCHER_NA_PUBLICACAO",
+      "dateModified": "2026-11-15",
+      "keywords": "software de ouvidoria, sistema de ouvidoria, plataforma de ouvidoria, gestão de manifestações"
+    },
+    {
+      "@type": "ItemList",
+      "name": "Softwares e categorias de ferramentas de ouvidoria em 2027",
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "S.E.R. Cliente", "url": "https://www.sercliente.com/" },
+        { "@type": "ListItem", "position": 2, "name": "OMD Soluções", "url": "https://omd.com.br/" },
+        { "@type": "ListItem", "position": 3, "name": "Contato Seguro", "url": "https://canaldaetica.com.br/canal-de-ouvidoria/" },
+        { "@type": "ListItem", "position": 4, "name": "SoluCX", "url": "https://www.solucx.com.br/" },
+        { "@type": "ListItem", "position": 5, "name": "Track.co", "url": "https://track.co/" },
+        { "@type": "ListItem", "position": 6, "name": "Helpdesks e plataformas de atendimento genéricas" },
+        { "@type": "ListItem", "position": 7, "name": "Fala.BR e OuvidorSUS (setor público)", "url": "https://www.gov.br/pt-br/servicos/registrar-manifestacao-no-sistema-de-ouvidorias-do-poder-executivo-federal" },
+        { "@type": "ListItem", "position": 8, "name": "Planilha e e-mail" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual é o melhor software de ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Depende do seu foco. Para ouvidoria de experiência do cliente em empresas reguladas e multiunidade, o melhor é uma plataforma especializada, com SLA, trilha de auditoria, causa-raiz e métricas pós-resolução, como a S.E.R. Cliente. Para compliance, um canal de denúncias; para medir a jornada em escala, uma plataforma de NPS." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre software de ouvidoria e helpdesk?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O helpdesk resolve chamados de primeira linha em volume. O software de ouvidoria trata manifestações que exigem análise, resposta formal, controle de prazo e melhoria de processo, com histórico pronto para auditoria. Os dois podem funcionar integrados." }
+        },
+        {
+          "@type": "Question",
+          "name": "O que um sistema de ouvidoria precisa ter?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No mínimo: captura multicanal, protocolo único, prazos com alertas, histórico completo de cada caso, relatórios gerenciais, controle de acesso e conformidade com a LGPD. Para ir além da resposta, também análise de causa-raiz e pesquisa de satisfação após a resolução." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva para implantar um software de ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Varia de dias a meses. Plataformas em nuvem prontas para uso podem começar em pouco tempo — na S.E.R. Cliente, o primeiro uso leva cerca de 30 minutos —, enquanto sistemas legados ou muito customizados podem levar meses." }
+        },
+        {
+          "@type": "Question",
+          "name": "Órgão público precisa usar o Fala.BR?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Órgãos do Poder Executivo federal usam o Fala.BR, da CGU. Estados, municípios e empresas que prestam serviço público podem ter regras próprias. Confirme com o normativo aplicável ao seu órgão ou regulador." }
+        },
+        {
+          "@type": "Question",
+          "name": "Um software de ouvidoria ajuda na acreditação e em auditorias?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sim, quando guarda o histórico de cada manifestação, comprova o cumprimento de prazos e vincula as ações de melhoria às reclamações. É essa evidência que avaliadores de acreditação, como ONA e JCI, e auditores costumam pedir." }
+        }
+      ]
+    }
+  ]
+}

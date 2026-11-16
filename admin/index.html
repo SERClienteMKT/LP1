@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Painel do Blog | S.E.R. Cliente</title>
+<link rel="icon" type="image/svg+xml" href="/fotos/logo-nav.svg">
+<link rel="cms-config-url" type="text/yaml" href="/admin/config.yml">
+</head>
+<body>
+<script src="https://unpkg.com/decap-cms@3.17.3/dist/decap-cms.js"></script>
+<script>
+(function () {
+  var h = window.h, createClass = window.createClass;
+
+  // Prévia com o mesmo CSS do blog publicado
+  CMS.registerPreviewStyle('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+  CMS.registerPreviewStyle('/blog/assets/blog.css');
+  CMS.registerPreviewTemplate('blog', createClass({
+    render: function () {
+      var d = this.props.entry.get('data');
+      return h('div', { style: { background: '#F6F6F4', minHeight: '100vh' } },
+        h('header', { className: 'hero', style: { paddingTop: '56px', paddingBottom: '48px' } },
+          h('div', { className: 'wrap' },
+            h('h1', { style: { fontSize: '44px' } }, d.get('titulo') || 'Título do artigo'),
+            h('p', { className: 'hero-sub' }, d.get('resumo') || ''))),
+        h('main', { className: 'art', style: { paddingTop: '40px' } },
+          h('div', { className: 'wrap' }, h('article', { className: 'prose' }, this.props.widgetFor('body')))));
+    }
+  }));
+
+  // Botão "Resposta rápida" (bloco de resposta direta no topo — ajuda Google e IAs a citarem o artigo)
+  CMS.registerEditorComponent({
+    id: 'resposta-rapida',
+    label: 'Resposta rápida',
+    fields: [{ name: 'texto', label: 'Resposta em 40–60 palavras', widget: 'text' }],
+    pattern: /^> \*\*Resposta rápida:\*\* (.*)$/m,
+    fromBlock: function (m) { return { texto: m[1] }; },
+    toBlock: function (o) { return '> **Resposta rápida:** ' + (o.texto || '').replace(/\n+/g, ' '); },
+    toPreview: function (o) { return '<div class="quick"><p><strong>Resposta rápida</strong> ' + (o.texto || '') + '</p></div>'; }
+  });
+
+  // Botão "Chamada para demo" (card de CTA no meio do texto, com UTM)
+  CMS.registerEditorComponent({
+    id: 'cta',
+    label: 'Chamada para demo',
+    fields: [
+      { name: 'tipo', label: 'Estilo', widget: 'select', default: 'cta-meio', options: [{ label: 'Escuro (início do artigo)', value: 'cta-topo' }, { label: 'Claro (meio do artigo)', value: 'cta-meio' }] },
+      { name: 'texto', label: 'Texto', widget: 'string', hint: 'Ex.: Quer ver isso funcionando na prática?' },
+      { name: 'botao', label: 'Texto do botão', widget: 'string', default: 'Agendar demonstração gratuita' },
+      { name: 'url', label: 'Link', widget: 'string', default: 'https://www.sercliente.com/?utm_source=blog&utm_medium=artigo&utm_content=cta-meio' }
+    ],
+    pattern: /^<!-- CTA: (cta-topo|cta-meio) \| [^\n]*? -->\n> (.*?) ?\[([^\]]+)\]\(([^)\s]+)\)$/m,
+    fromBlock: function (m) { return { tipo: m[1], texto: m[2], botao: m[3].replace(/\s*→\s*$/, ''), url: m[4] }; },
+    toBlock: function (o) {
+      var t = (o.texto || '').replace(/\|/g, '-');
+      return '<!-- CTA: ' + o.tipo + ' | ' + t + ' | ' + o.url + ' -->\n> ' + t + ' [' + (o.botao || 'Agendar demonstração gratuita') + ' →](' + o.url + ')';
+    },
+    toPreview: function (o) {
+      return '<div class="cta-inline' + (o.tipo === 'cta-topo' ? ' dark' : '') + '"><p>' + (o.texto || '') + '</p><a class="btn btn-sm" href="#">' + (o.botao || 'Agendar demonstração gratuita') + '</a></div>';
+    }
+  });
+})();
+</script>
+</body>
+</html>
