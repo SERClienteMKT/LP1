@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sercliente.com/#organization",
+      "name": "S.E.R. Cliente",
+      "url": "https://www.sercliente.com/",
+      "logo": "https://www.sercliente.com/lp/assets/brand/ser-cliente-logo.png",
+      "description": "Plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati.",
+      "founder": { "@id": "https://www.sercliente.com/#daniela-fantinati" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sercliente.com/#daniela-fantinati",
+      "name": "Daniela Fantinati",
+      "jobTitle": "Fundadora e CEO",
+      "worksFor": { "@id": "https://www.sercliente.com/#organization" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.sercliente.com/blog/metricas-de-cx/#article",
+      "headline": "10 métricas de CX que todo board quer ver (e como calcular cada uma)",
+      "description": "Métricas de CX com fórmula e exemplo calculado: NPS, CSAT, CES, tempo de resposta, % no SLA, FCR e recorrência. Monte o painel que a diretoria quer ver.",
+      "inLanguage": "pt-BR",
+      "mainEntityOfPage": "https://www.sercliente.com/blog/metricas-de-cx/",
+      "author": { "@id": "https://www.sercliente.com/#organization" },
+      "publisher": { "@id": "https://www.sercliente.com/#organization" },
+      "datePublished": "PREENCHER_NA_PUBLICACAO",
+      "dateModified": "2026-11-16",
+      "keywords": "métricas de CX, KPIs de CX, indicadores de CX, NPS, CSAT, CES, resolução no primeiro contato, taxa de recorrência, % dentro do SLA"
+    },
+    {
+      "@type": "ItemList",
+      "name": "10 métricas de CX para a diretoria",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 10,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "NPS (Net Promoter Score)", "description": "% de promotores (notas 9 e 10) − % de detratores (notas 0 a 6)." },
+        { "@type": "ListItem", "position": 2, "name": "CSAT (Customer Satisfaction Score)", "description": "(Respostas com nota 4 ou 5 ÷ total de respostas) × 100." },
+        { "@type": "ListItem", "position": 3, "name": "CES (Customer Effort Score)", "description": "(Respostas com nota 5, 6 ou 7 ÷ total de respostas) × 100, em escala de 1 a 7." },
+        { "@type": "ListItem", "position": 4, "name": "Tempo de primeira resposta", "description": "Intervalo entre o registro da manifestação e o primeiro retorno da equipe; reportar média e mediana (com percentil 90 ou pior caso)." },
+        { "@type": "ListItem", "position": 5, "name": "Tempo médio de resolução", "description": "Soma dos tempos entre abertura e conclusão ÷ nº de manifestações concluídas no período." },
+        { "@type": "ListItem", "position": 6, "name": "% de manifestações dentro do SLA", "description": "(Concluídas dentro do prazo ÷ total de concluídas no período) × 100." },
+        { "@type": "ListItem", "position": 7, "name": "Resolução no primeiro contato (FCR)", "description": "(Resolvidas sem novo contato nem reabertura em X dias ÷ total de resolvidas) × 100." },
+        { "@type": "ListItem", "position": 8, "name": "Taxa de recorrência", "description": "(Manifestações com causa-raiz já tratada nos últimos 90 dias ÷ total de manifestações do período) × 100." },
+        { "@type": "ListItem", "position": 9, "name": "Resolutividade percebida", "description": "(Respostas \"sim\" para \"Sua demanda foi resolvida?\" ÷ total de respostas) × 100." },
+        { "@type": "ListItem", "position": 10, "name": "Reclamações por mil clientes", "description": "(Nº de reclamações ÷ base do período) × 1.000." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quais são as principais métricas de CX?",
+          "acceptedAnswer": { "@type": "Answer", "text": "As principais são NPS, CSAT e CES, que medem percepção. Na operação, tempo de primeira resposta, tempo de resolução, % no SLA e resolução no primeiro contato. No resultado, taxa de recorrência, resolutividade percebida, reclamações por mil clientes e, quando o cliente pode sair, churn." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre NPS, CSAT e CES?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O NPS mede a disposição de recomendar a empresa. O CSAT mede a satisfação com uma interação específica. O CES mede o esforço para ter a demanda resolvida. Use o NPS para a relação, o CSAT para a qualidade da resposta e o CES para achar atritos no processo." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre métrica e KPI de CX?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Métrica é qualquer número que você acompanha. KPI de CX é a métrica escolhida como prioridade, com meta, dono e prazo. Toda KPI é métrica, mas nem toda métrica merece virar KPI." }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é um bom NPS?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Não existe um número universal. Compare com o seu próprio histórico e com referências do seu setor, que variam bastante. Há benchmarks setoriais publicados por empresas de pesquisa; confira a metodologia e a amostra antes de usá-los como meta." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quantas métricas de CX apresentar para a diretoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "De 5 a 6 por reunião, escolhidas pela pergunta do momento. Cada uma com tendência, tamanho da amostra e, se possível, uma decisão pedida. As outras ficam no painel do time." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quando aplicar NPS, CSAT e CES: após o atendimento ou após a resolução?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Após a resolução, quando o objetivo é saber se a tratativa funcionou. A pesquisa logo após o primeiro contato mede a cordialidade do atendimento, não se o problema acabou." }
+        },
+        {
+          "@type": "Question",
+          "name": "Devo usar média ou mediana para tempo de resposta?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Use a mediana, com o percentil 90 ou o pior caso ao lado. A média é distorcida por poucos casos extremos: no exemplo deste artigo, a média dá 12 horas e a mediana, 4 horas." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o prazo de resposta de uma ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Depende do setor. Na ouvidoria pública, a Lei 13.460/2017 (art. 16) prevê 30 dias, prorrogáveis uma vez por igual período, com justificativa. No SAC de serviços regulados, o Decreto 13.135/2026 (art. 21) prevê até 7 dias corridos para demandas não urgentes. Reguladores setoriais podem ter regras próprias. Conteúdo informativo: confirme com a norma vigente e a assessoria jurídica da instituição." }
+        }
+      ]
+    }
+  ]
+}

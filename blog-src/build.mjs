@@ -144,7 +144,7 @@ function render(blocks, fm) {
   const closeFaq = () => { if (faqOpen) { out.push('</div></details>'); faqOpen = false; } if (inFaq) { out.push('</div>'); inFaq = false; } };
   const push = h => (endBox ? endBox.push(h) : out.push(h));
   for (const b of blocks) {
-    if (b.t === 'h' && b.n === 1) { title = b.text; continue; }
+    if (b.t === 'h' && b.n === 1) { if (!title) title = b.text; continue; }
     if (b.t === 'cta') {
       if (b.tipo === 'cta-fim') { closeFaq(); endBox = []; endBox.url = b.url; continue; }
       cta = b; continue;
