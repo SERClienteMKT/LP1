@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sercliente.com/#organization",
+      "name": "S.E.R. Cliente",
+      "url": "https://www.sercliente.com/",
+      "logo": "https://www.sercliente.com/lp/assets/brand/ser-cliente-logo.png",
+      "description": "Plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati.",
+      "founder": { "@id": "https://www.sercliente.com/#daniela-fantinati" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sercliente.com/#daniela-fantinati",
+      "name": "Daniela Fantinati",
+      "jobTitle": "Fundadora e CEO",
+      "worksFor": { "@id": "https://www.sercliente.com/#organization" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.sercliente.com/blog/ouvidoria/#article",
+      "headline": "Ouvidoria: o que é, para que serve e como estruturar uma ouvidoria eficiente",
+      "description": "Entenda o que é ouvidoria, para que serve, como funciona e o passo a passo para estruturar uma ouvidoria eficiente, com prazos, indicadores e checklist.",
+      "inLanguage": "pt-BR",
+      "mainEntityOfPage": "https://www.sercliente.com/blog/ouvidoria/",
+      "author": { "@id": "https://www.sercliente.com/#organization" },
+      "publisher": { "@id": "https://www.sercliente.com/#organization" },
+      "datePublished": "PREENCHER_NA_PUBLICACAO",
+      "dateModified": "2026-11-16",
+      "keywords": "o que é ouvidoria, para que serve a ouvidoria, como estruturar uma ouvidoria, ouvidoria empresarial, tipos de manifestação, ouvidoria interna",
+      "about": { "@type": "Thing", "name": "Ouvidoria" }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.sercliente.com/blog/ouvidoria/#howto",
+      "name": "Como estruturar uma ouvidoria eficiente em 11 passos",
+      "description": "Passo a passo para montar uma ouvidoria do zero ou reorganizar a que já existe, com política, canais, fluxo, prazos, classificação, resposta, causa-raiz, indicadores e proteção de dados.",
+      "inLanguage": "pt-BR",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Defina o propósito, o patrocinador e a posição na estrutura", "text": "Defina para que a ouvidoria existe, a quem se reporta e que autonomia tem. O ideal é que responda à alta direção e tenha um patrocinador que dê peso às cobranças." },
+        { "@type": "HowToStep", "position": 2, "name": "Escreva a política (ou regimento) da ouvidoria", "text": "Defina escopo, instância, prazos, sigilo e anonimato e a aplicação da LGPD. Aprove a política com a diretoria e divulgue às áreas." },
+        { "@type": "HowToStep", "position": 3, "name": "Escolha o ouvidor e dimensione a equipe", "text": "Busque escuta ativa, boa escrita, capacidade de mediação e trânsito com a diretoria. Dimensione a equipe pelo volume, pelos canais, pelas unidades e pela complexidade dos casos." },
+        { "@type": "HowToStep", "position": 4, "name": "Abra canais acessíveis", "text": "Ofereça formulário, e-mail, telefone, atendimento presencial e link ou QR code em pontos físicos, com todos os canais registrados no mesmo lugar e com os mesmos campos." },
+        { "@type": "HowToStep", "position": 5, "name": "Desenhe o fluxo e a matriz de responsabilidades", "text": "Defina quem responde cada assunto, nomeie um ponto focal por unidade, gere protocolo para cada manifestação e escreva a regra de escalonamento quando a área não responde." },
+        { "@type": "HowToStep", "position": 6, "name": "Defina prazos (SLA) por tipo e criticidade", "text": "Estabeleça prazos diferentes por criticidade, com alertas antes do vencimento. O prazo interno nunca pode ultrapassar o prazo regulatório do setor." },
+        { "@type": "HowToStep", "position": 7, "name": "Padronize a classificação", "text": "Use listas fechadas de tipo, assunto e subassunto, unidade e local, perfil do manifestante e origem. Revise as listas a cada seis meses." },
+        { "@type": "HowToStep", "position": 8, "name": "Padronize a resposta ao cliente", "text": "Responda em quatro movimentos: acolher, explicar, informar a ação e indicar o próximo passo, em linguagem simples e sem respostas genéricas." },
+        { "@type": "HowToStep", "position": 9, "name": "Feche o ciclo com análise de causa-raiz", "text": "Para temas recorrentes ou casos graves, use 5 porquês ou diagrama de Ishikawa e termine com um plano de ação com dono, prazo e indicador de verificação." },
+        { "@type": "HowToStep", "position": 10, "name": "Meça e reporte para a diretoria", "text": "Defina os indicadores e a frequência do relatório. Mostre prazo, satisfação, temas recorrentes e o que mudou por causa da ouvidoria, não só o volume." },
+        { "@type": "HowToStep", "position": 11, "name": "Divulgue a ouvidoria e proteja os dados", "text": "Divulgue a ouvidoria para clientes e áreas internas. Restrinja o acesso por perfil, mantenha trilha de auditoria e siga a LGPD em coleta, guarda e descarte." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sercliente.com/blog/ouvidoria/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que faz uma ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A ouvidoria recebe, registra, analisa e encaminha manifestações de clientes, usuários ou cidadãos, cobra resposta das áreas responsáveis e responde ao manifestante dentro do prazo. Também usa o que ouve para identificar falhas recorrentes e propor melhorias de processo à gestão." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre ouvidoria e SAC?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O SAC é a primeira instância: trata dúvidas, pedidos e problemas do dia a dia, em volume. A ouvidoria é a segunda instância: entra quando o SAC não resolveu ou quando a manifestação exige análise, resposta formal e melhoria de processo." }
+        },
+        {
+          "@type": "Question",
+          "name": "Ouvidoria é obrigatória para empresas privadas?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Em regra, não. Ela é obrigatória no setor público e em setores regulados, como instituições financeiras (Resolução CMN 4.860/2020) e operadoras de planos de saúde (RN ANS 323/2013). Contratos de concessão e acreditações também podem exigi-la. Confirme sempre a norma vigente do seu setor." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo a ouvidoria tem para responder?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Depende do setor. No setor público, são 30 dias, prorrogáveis uma vez por igual período (Lei 13.460/2017). Nas instituições financeiras, até 10 dias úteis; nas operadoras de planos de saúde, até 7 dias úteis. Nas empresas sem regra específica, o prazo é definido na política interna da ouvidoria." }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso fazer uma reclamação anônima na ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Depende da política de cada organização. Nas ouvidorias públicas federais, a manifestação anônima é aceita, mas não gera protocolo nem resposta, segundo o FAQ do gov.br. Por isso, muitas ouvidorias oferecem a alternativa de se identificar com sigilo: a ouvidoria conhece quem é o manifestante, mas protege a identidade dele." }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é ouvidoria interna?",
+          "acceptedAnswer": { "@type": "Answer", "text": "É o canal de ouvidoria voltado aos colaboradores, para temas como relação de trabalho, gestão e clima organizacional. É diferente do canal de denúncias, que trata integridade, fraudes e condutas antiéticas, embora os dois possam trocar casos entre si." }
+        },
+        {
+          "@type": "Question",
+          "name": "O que faz um ouvidor?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O ouvidor representa o cliente dentro da organização. Ele media conflitos, garante prazos e qualidade das respostas, cobra as áreas e reporta tendências e riscos à diretoria. Para isso, precisa de autonomia e acesso direto à alta gestão." }
+        },
+        {
+          "@type": "Question",
+          "name": "A ouvidoria pode punir irregularidades?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Não. A ouvidoria apura, registra e encaminha. Quem aplica medidas são as áreas competentes, como RH, compliance, jurídico ou corregedoria. O papel da ouvidoria é garantir que o caso chegue a quem decide e que o manifestante receba retorno." }
+        }
+      ]
+    }
+  ]
+}

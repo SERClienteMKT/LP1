@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sercliente.com/#organization",
+      "name": "S.E.R. Cliente",
+      "url": "https://www.sercliente.com/",
+      "logo": "https://www.sercliente.com/lp/assets/brand/ser-cliente-logo.png",
+      "description": "Plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati.",
+      "founder": { "@id": "https://www.sercliente.com/#daniela-fantinati" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sercliente.com/#daniela-fantinati",
+      "name": "Daniela Fantinati",
+      "jobTitle": "Fundadora e CEO",
+      "worksFor": { "@id": "https://www.sercliente.com/#organization" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.sercliente.com/blog/ouvidoria-em-saude/#article",
+      "headline": "Ouvidoria hospitalar e em saúde: guia para hospitais, clínicas e operadoras",
+      "description": "Guia de ouvidoria hospitalar e em saúde: como estruturar, prazos, indicadores, ONA, JCI, ANS e LGPD para hospitais, clínicas e operadoras. Com checklist.",
+      "inLanguage": "pt-BR",
+      "mainEntityOfPage": "https://www.sercliente.com/blog/ouvidoria-em-saude/",
+      "author": { "@id": "https://www.sercliente.com/#organization" },
+      "publisher": { "@id": "https://www.sercliente.com/#organization" },
+      "datePublished": "PREENCHER_NA_PUBLICACAO",
+      "dateModified": "2026-11-16",
+      "keywords": "ouvidoria hospitalar, ouvidoria em saúde, ouvidoria de operadora de plano de saúde, ouvidoria em clínicas, manifestações de pacientes, indicadores de ouvidoria hospitalar, ouvidoria e acreditação hospitalar, voz do paciente",
+      "about": [
+        { "@type": "Thing", "name": "Ouvidoria hospitalar" },
+        { "@type": "Thing", "name": "Ouvidoria em saúde" }
+      ],
+      "citation": [
+        "https://bvsms.saude.gov.br/bvs/saudelegis/ans/2013/res0323_03_04_2013.html",
+        "https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html",
+        "https://www.gov.br/saude/pt-br/canais-de-atendimento/ouvsus",
+        "https://www.saudebusiness.com/hospitais/ona-divulga-hoje-o-manual-opss-2026/",
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+        "https://jointcommissioninternational.org/resources/news/2024/07/jci-publishes-8th-edition-of-international-accreditation-standards"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.sercliente.com/blog/ouvidoria-em-saude/#fluxo",
+      "name": "Como funciona a ouvidoria hospitalar: o fluxo em 7 etapas",
+      "description": "Fluxo de tratamento de manifestações de pacientes, familiares e beneficiários, do recebimento à retroalimentação.",
+      "inLanguage": "pt-BR",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Recebimento multicanal", "text": "Receba manifestações por formulário na internet, QR code no quarto e na recepção, e-mail, telefone e atendimento presencial, todas no mesmo lugar e com os mesmos campos." },
+        { "@type": "HowToStep", "position": 2, "name": "Registro e protocolo", "text": "Dê a cada manifestação um número único, entregue ao manifestante na hora, para que ele acompanhe o andamento sem ligar de novo." },
+        { "@type": "HowToStep", "position": 3, "name": "Classificação", "text": "Classifique por tipo, tema, unidade, setor e criticidade. Relatos com risco assistencial não entram na mesma fila de queixas sobre estrutura." },
+        { "@type": "HowToStep", "position": 4, "name": "Encaminhamento", "text": "Encaminhe o caso ao setor responsável com prazo interno menor que o prazo de resposta ao paciente." },
+        { "@type": "HowToStep", "position": 5, "name": "Tratativa e análise de causa-raiz", "text": "O setor apura e propõe ação. Para temas recorrentes ou graves, aplique uma ferramenta de qualidade, como 5 porquês ou Ishikawa. Eventos assistenciais também vão ao núcleo de segurança do paciente." },
+        { "@type": "HowToStep", "position": 6, "name": "Resposta e encerramento", "text": "Responda em linguagem clara, empática e sem jargão, dizendo o que foi apurado e o que vai mudar." },
+        { "@type": "HowToStep", "position": 7, "name": "Pesquisa pós-resolução e retroalimentação", "text": "Pergunte ao manifestante se a resposta resolveu e leve os dados ao relatório e ao plano de ação." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que faz a ouvidoria de um hospital?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Recebe, registra, encaminha e responde as manifestações de pacientes e familiares, controlando o prazo de cada uma. Também analisa os temas recorrentes e propõe melhorias à gestão. É a voz do paciente organizada em dados." }
+        },
+        {
+          "@type": "Question",
+          "name": "Ouvidoria hospitalar é obrigatória?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Depende do tipo de instituição. Operadoras de planos devem manter ouvidoria pela RN ANS nº 323/2013, e serviços públicos seguem a Lei nº 13.460/2017. Em hospitais e clínicas privadas, não identificamos obrigação federal geral, mas a ouvidoria costuma ser exigida pela acreditação, por contratos com operadoras e por normas locais. Conteúdo informativo: confirme com a assessoria jurídica." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o prazo de resposta da ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nas operadoras, até 7 dias úteis, ou até 30 dias úteis em casos excepcionais, justificados e pactuados com o beneficiário (RN ANS 323/2013). Nos serviços públicos, até 30 dias, prorrogáveis uma vez (Lei 13.460/2017, art. 16). Instituições privadas definem SLA próprio, de preferência por criticidade." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre ouvidoria e SAC no hospital?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O SAC e a recepção resolvem a demanda na primeira instância, na hora. A ouvidoria é a segunda instância: faz a escuta qualificada, a mediação e a análise de recorrência, e propõe mudanças de processo." }
+        },
+        {
+          "@type": "Question",
+          "name": "A ouvidoria ajuda na acreditação ONA e JCI?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sim. Registros rastreáveis, prazos cumpridos, análise de causa e evidência de melhoria são o tipo de prova que os avaliadores observam. A ouvidoria não garante o resultado da acreditação, mas sem ela essa evidência fica difícil de reunir. Para escolher a ferramenta, veja os 7 critérios para escolher um sistema de ouvidoria hospitalar." }
+        },
+        {
+          "@type": "Question",
+          "name": "Como a ouvidoria deve tratar os dados de saúde do paciente?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Como dado pessoal sensível, conforme a LGPD. Colete o mínimo necessário, restrinja o acesso por perfil, mantenha trilha de auditoria e garanta sigilo nas denúncias. Valide as práticas com o encarregado de dados da instituição." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o melhor sistema de ouvidoria para hospital?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Não existe um único melhor para todos. O adequado reúne os canais com protocolo único, controla prazos com alertas, guarda trilha de auditoria, restringe o acesso a dados de saúde por perfil e gera relatórios para a acreditação. A S.E.R. Cliente é uma plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati, com solução para saúde. Compare as opções pelos 7 critérios para escolher um sistema de ouvidoria hospitalar." }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde reclamar de atendimento no SUS?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Na ouvidoria do próprio serviço ou da secretaria de saúde do município ou estado. Também é possível usar o OuvSUS, do Ministério da Saúde, pelo Disque 136 ou pelo formulário na internet." }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sercliente.com/#organization",
+      "name": "S.E.R. Cliente",
+      "url": "https://www.sercliente.com/",
+      "logo": "https://www.sercliente.com/lp/assets/brand/ser-cliente-logo.png",
+      "description": "Plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati.",
+      "founder": { "@id": "https://www.sercliente.com/#daniela-fantinati" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sercliente.com/#daniela-fantinati",
+      "name": "Daniela Fantinati",
+      "jobTitle": "Fundadora e CEO",
+      "worksFor": { "@id": "https://www.sercliente.com/#organization" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.sercliente.com/blog/relatorio-de-ouvidoria/#article",
+      "headline": "Como fazer um relatório de ouvidoria (com modelo pronto)",
+      "description": "Aprenda a fazer um relatório de ouvidoria: modelo em 9 seções, indicadores com fórmula, gráficos e periodicidade para gestão, board e auditoria.",
+      "inLanguage": "pt-BR",
+      "image": "https://www.sercliente.com/lp/assets/plataforma/relatorios.png",
+      "mainEntityOfPage": "https://www.sercliente.com/blog/relatorio-de-ouvidoria/",
+      "author": { "@id": "https://www.sercliente.com/#organization" },
+      "publisher": { "@id": "https://www.sercliente.com/#organization" },
+      "datePublished": "PREENCHER_NA_PUBLICACAO",
+      "dateModified": "2026-11-16",
+      "keywords": "relatório de ouvidoria, modelo de relatório de ouvidoria, relatório de gestão de ouvidoria, relatório anual de ouvidoria, relatório gerencial de ouvidoria, indicadores do relatório de ouvidoria, relatório semestral de ouvidoria, relatório estatístico de ouvidoria"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.sercliente.com/blog/relatorio-de-ouvidoria/#howto",
+      "name": "Como fazer um relatório de ouvidoria, passo a passo",
+      "description": "Sete passos para montar um relatório de ouvidoria com indicadores, causa-raiz, providências e plano de ação.",
+      "inLanguage": "pt-BR",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Defina público, objetivo e periodicidade", "text": "Escolha qual versão você está montando: operacional, executiva, de conformidade ou de transparência." },
+        { "@type": "HowToStep", "position": 2, "name": "Feche o período e padronize a base", "text": "Use categorias, nomes de unidades e status iguais em todas as fontes. Sem categoria padronizada não há comparação." },
+        { "@type": "HowToStep", "position": 3, "name": "Extraia os indicadores", "text": "Calcule os indicadores e compare com o período anterior e com a meta." },
+        { "@type": "HowToStep", "position": 4, "name": "Analise o qualitativo", "text": "Leia as manifestações dos temas principais e faça a análise de causa-raiz." },
+        { "@type": "HowToStep", "position": 5, "name": "Levante as providências com as áreas", "text": "Registre as providências concluídas e pendentes, sempre com evidência." },
+        { "@type": "HowToStep", "position": 6, "name": "Escreva o sumário executivo por último", "text": "Só depois da análise você sabe quais são os três números que importam." },
+        { "@type": "HowToStep", "position": 7, "name": "Valide, distribua e registre", "text": "Envie a quem a norma ou a governança define e anote as recomendações para cobrar no próximo ciclo." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como fazer um relatório de ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Defina o público e a periodicidade, padronize a base de dados e extraia os indicadores comparando com o período anterior. Depois analise a causa-raiz dos temas recorrentes, levante as providências com as áreas e escreva o sumário executivo por último. Feche com um plano de ação com responsáveis e prazos." }
+        },
+        {
+          "@type": "Question",
+          "name": "O que deve conter um relatório de ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Volume e perfil das manifestações, desempenho de prazos, temas recorrentes com causa-raiz, satisfação pós-resolução, providências adotadas e plano de ação. No serviço público, o conteúdo mínimo está no art. 15 da Lei 13.460/2017." }
+        },
+        {
+          "@type": "Question",
+          "name": "O relatório de ouvidoria é obrigatório?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Para órgãos públicos, sim: o relatório de gestão é anual pela Lei 13.460/2017, que se aplica subsidiariamente a particulares que prestam serviço público. Instituições financeiras seguem a Resolução CMN 4.860/2020 (semestral) e operadoras de saúde enviam o REA-Ouvidorias à ANS. Nas demais organizações, é boa prática e evidência em auditorias e acreditações." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a periodicidade ideal do relatório de ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Mensal para a gestão operacional, trimestral para a diretoria e anual ou semestral, conforme a norma, para prestação de contas e regulador." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais indicadores usar no relatório de ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Volume por tipo, canal e unidade; percentual no prazo; tempo médio e mediano de resposta; backlog; reabertura; recorrência por tema; resolutividade percebida; CSAT, CES ou NPS pós-resolução; e melhorias implementadas." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre relatório gerencial e relatório de gestão da ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O gerencial é interno, detalhado e frequente, feito para corrigir rota. O de gestão é a prestação de contas do período, em geral anual, e muitas vezes é publicado." }
+        },
+        {
+          "@type": "Question",
+          "name": "Como apresentar o relatório de ouvidoria para a diretoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Em uma página: três números, três destaques e as decisões que você precisa da diretoria. O detalhe vai para o anexo." }
+        },
+        {
+          "@type": "Question",
+          "name": "Existe modelo pronto de relatório de ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Órgãos públicos publicam modelos para casos específicos, como as orientações e o modelo da CGE-GO para ouvidorias municipais. Para empresas privadas, adapte as 9 seções deste artigo ao seu público." }
+        }
+      ]
+    }
+  ]
+}

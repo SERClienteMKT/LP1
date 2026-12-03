@@ -1,0 +1,80 @@
+# Decap CMS — Blog S.E.R. Cliente
+# Painel em https://www.sercliente.com/admin/ · login com conta do GitHub (acesso de escrita ao repositório)
+backend:
+  name: github
+  repo: SERClienteMKT/LP1
+  branch: main
+  base_url: https://www.sercliente.com
+  auth_endpoint: api/cms-auth
+  commit_messages:
+    create: 'Blog: cria "{{slug}}"'
+    update: 'Blog: atualiza "{{slug}}"'
+    delete: 'Blog: remove "{{slug}}"'
+    uploadMedia: 'Blog: envia imagem "{{path}}"'
+    deleteMedia: 'Blog: remove imagem "{{path}}"'
+
+# Rascunho → Em revisão → Pronto: cada artigo vira um pull request até ser publicado
+publish_mode: editorial_workflow
+
+# Para testar localmente: `npx decap-server` + abrir /admin/ em localhost
+local_backend: true
+
+locale: pt
+site_url: https://www.sercliente.com
+display_url: https://www.sercliente.com/blog/
+logo_url: /fotos/logo_footer-preto.png
+
+media_folder: content/blog/imagens
+public_folder: /blog/imagens
+
+collections:
+  - name: blog
+    label: Artigos do blog
+    label_singular: Artigo
+    description: Artigos publicados em www.sercliente.com/blog. Escreva em Markdown; use os botões "Resposta rápida" e "Chamada para demo" do editor.
+    folder: content/blog
+    create: true
+    slug: '{{slug}}'
+    identifier_field: titulo
+    summary: '{{titulo}} — {{status}} ({{publicado_em}})'
+    sortable_fields: ['publicado_em', 'titulo']
+    preview_path: 'blog/{{slug}}/'
+    fields:
+      - { name: titulo, label: Título (H1), widget: string, hint: 'Até ~70 caracteres. Ex.: Como fazer um relatório de ouvidoria (com modelo)' }
+      - { name: resumo, label: Resumo, widget: text, hint: '1–2 frases. Aparece abaixo do título e no card da listagem.' }
+      - name: pilar
+        label: Tema
+        widget: select
+        options:
+          - { label: Ouvidoria, value: ouvidoria }
+          - { label: Métricas de CX, value: metricas }
+          - { label: Saúde, value: saude }
+          - { label: Rodovias, value: rodovias }
+          - { label: Educação, value: educacao }
+          - { label: IA em CX, value: ia }
+          - { label: Liderança em CX, value: lideranca }
+      - name: autor
+        label: Autor
+        widget: select
+        default: Equipe S.E.R. Cliente
+        options: [Equipe S.E.R. Cliente, Daniela Fantinati]
+      - { name: capa, label: Imagem de capa, widget: image, required: false, choose_url: false, hint: 'Só telas reais da plataforma ou fotos reais. Vazio = capa com as cores da marca.' }
+      - { name: publicado_em, label: Data de publicação, widget: datetime, format: 'YYYY-MM-DD', date_format: 'DD/MM/YYYY', time_format: false }
+      - { name: atualizado_em, label: Última atualização, widget: datetime, format: 'YYYY-MM-DD', date_format: 'DD/MM/YYYY', time_format: false, required: false }
+      - name: status
+        label: Status no site
+        widget: select
+        default: publicado
+        options:
+          - { label: 'Publicado (aparece no blog)', value: publicado }
+          - { label: 'Rascunho (não aparece)', value: rascunho }
+      - name: seo
+        label: SEO (opcional)
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+          - { name: title_seo, label: Título para o Google, widget: string, required: false, hint: 'Até 60 caracteres. Vazio = título + " | S.E.R. Cliente"' }
+          - { name: meta_description, label: Descrição para o Google, widget: text, required: false, hint: '140–155 caracteres. Vazio = resumo.' }
+          - { name: palavra_chave, label: Palavra-chave principal, widget: string, required: false }
+      - { name: body, label: Texto do artigo, widget: markdown, buttons: [bold, italic, link, heading-two, heading-three, quote, bulleted-list, numbered-list], editor_components: [image, resposta-rapida, cta] }

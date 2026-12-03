@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sercliente.com/#organization",
+      "name": "S.E.R. Cliente",
+      "url": "https://www.sercliente.com/",
+      "logo": "https://www.sercliente.com/lp/assets/brand/ser-cliente-logo.png",
+      "description": "Plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati.",
+      "founder": { "@id": "https://www.sercliente.com/#daniela-fantinati" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sercliente.com/#daniela-fantinati",
+      "name": "Daniela Fantinati",
+      "jobTitle": "Fundadora e CEO",
+      "worksFor": { "@id": "https://www.sercliente.com/#organization" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.sercliente.com/blog/sistema-de-ouvidoria-hospitalar/#article",
+      "headline": "Sistema de ouvidoria hospitalar: 7 critérios para escolher (e o que a acreditação vai cobrar)",
+      "description": "Como escolher um sistema de ouvidoria hospitalar: 7 critérios ligados a ONA, JCI, ANS e LGPD, tabela comparativa e checklist para levar à demo.",
+      "inLanguage": "pt-BR",
+      "mainEntityOfPage": "https://www.sercliente.com/blog/sistema-de-ouvidoria-hospitalar/",
+      "author": { "@id": "https://www.sercliente.com/#organization" },
+      "publisher": { "@id": "https://www.sercliente.com/#organization" },
+      "datePublished": "PREENCHER_NA_PUBLICACAO",
+      "dateModified": "2026-11-16",
+      "keywords": "sistema de ouvidoria hospitalar, software de ouvidoria hospitalar, sistema de ouvidoria para saúde, ouvidoria de operadora de plano de saúde, gestão de manifestações de pacientes, ouvidoria hospitalar acreditação"
+    },
+    {
+      "@type": "ItemList",
+      "name": "7 critérios para escolher um sistema de ouvidoria hospitalar",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 7,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Prazos por tipo e criticidade, com alerta antes de vencer" },
+        { "@type": "ListItem", "position": 2, "name": "Trilha de auditoria que vira evidência de acreditação" },
+        { "@type": "ListItem", "position": 3, "name": "Do registro à melhoria: causa-raiz, ação e recorrência" },
+        { "@type": "ListItem", "position": 4, "name": "Ponte com a segurança do paciente" },
+        { "@type": "ListItem", "position": 5, "name": "LGPD: dado de saúde é dado sensível" },
+        { "@type": "ListItem", "position": 6, "name": "Rede multiunidade: autonomia na ponta, visão única na diretoria" },
+        { "@type": "ListItem", "position": 7, "name": "Voz do paciente fácil de registrar, acompanhar e avaliar" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual o melhor sistema de ouvidoria para hospital?",
+          "acceptedAnswer": { "@type": "Answer", "text": "É o que cumpre os 7 critérios da saúde: prazos por criticidade, trilha de auditoria, causa-raiz, ponte com a segurança do paciente, LGPD, gestão multiunidade e acompanhamento sem login. Helpdesks genéricos costumam falhar em causa-raiz e evidência para acreditação. A S.E.R. Cliente é uma plataforma brasileira de gestão de feedbacks e ouvidoria com IA feita para hospitais, clínicas e operadoras." }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é um sistema de ouvidoria hospitalar?",
+          "acceptedAnswer": { "@type": "Answer", "text": "É o software que recebe, distribui, controla prazos, responde e analisa as manifestações de pacientes, acompanhantes e beneficiários, guardando a trilha de cada caso. Diferente de um helpdesk, ele foi feito para fechar o ciclo: da manifestação à causa-raiz e à melhoria, com relatórios para acreditação e reguladores." }
+        },
+        {
+          "@type": "Question",
+          "name": "Hospital privado é obrigado a ter ouvidoria?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Não localizamos lei federal geral que obrigue todo hospital privado a ter ouvidoria. A exigência costuma vir de normas setoriais e de contratos: a RN 323/2013 da ANS para operadoras, a Lei 13.460/2017 para serviços públicos (e, de forma subsidiária, para serviços públicos prestados por particulares) e os contratos com o SUS. Programas de acreditação também valorizam um canal estruturado. Confirme a situação da sua instituição com a assessoria jurídica." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é o prazo de resposta da ouvidoria na saúde?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nas operadoras, até 7 dias úteis para a resposta conclusiva, com possibilidade de até 30 dias úteis em casos excepcionais, justificados e pactuados com o beneficiário (RN 323/2013, art. 3º, VI). Nos serviços públicos, 30 dias prorrogáveis por mais 30, com justificativa (Lei 13.460/2017, art. 16). Em hospitais privados, vale o prazo definido na política interna." }
+        },
+        {
+          "@type": "Question",
+          "name": "Um software de ouvidoria hospitalar ajuda na acreditação ONA ou JCI?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ajuda a evidenciar o que o avaliador quer ver: registro, prazo cumprido, devolutiva ao paciente e ciclo de melhoria. O software não garante a acreditação. Ele organiza a prova de que a ouvidoria funciona." }
+        },
+        {
+          "@type": "Question",
+          "name": "Como a LGPD se aplica às manifestações de pacientes?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Dado referente à saúde é dado pessoal sensível (LGPD, art. 5º, II), com hipóteses de tratamento restritas pelo art. 11. Na prática, limite o acesso por perfil, registre quem acessou cada caso e evite que manifestações circulem por e-mail. Confirme os detalhes com o encarregado de dados (DPO)." }
+        },
+        {
+          "@type": "Question",
+          "name": "Hospital que atende SUS pode usar um sistema próprio além do OuvidorSUS?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Muitas instituições usam o sistema público adotado pela rede e, em paralelo, uma ferramenta própria de gestão interna das manifestações. As regras variam por contrato e por secretaria de saúde. Confirme com a ouvidoria da secretaria antes de definir o fluxo." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva para implantar um sistema de ouvidoria para saúde?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Depende do fornecedor e do volume de integrações. Na S.E.R. Cliente, o acesso é liberado em 30 minutos e o onboarding leva até três encontros de 1 hora. Integrações por API e a importação do histórico passam por um levantamento técnico." }
+        }
+      ]
+    }
+  ]
+}

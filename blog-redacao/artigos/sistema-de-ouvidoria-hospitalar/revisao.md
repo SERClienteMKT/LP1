@@ -1,0 +1,39 @@
+# Revisão — Sistema de ouvidoria hospitalar: 7 critérios para escolher (e o que a acreditação vai cobrar)
+Data: 2026-11-16
+Veredito: APROVADO COM AJUSTES MENORES
+
+Status do artigo mantido em `otimizado`. Passa a `revisado` quando a obrigatória 1 for resolvida (o editor pode fazer a troca, sem nova revisão completa).
+
+## Obrigatórias (bloqueiam publicação)
+
+1. [Seção "O que a acreditação costuma cobrar da ouvidoria?"] "Leia como orientação de preparo, não como lista oficial de exigências. **[A VALIDAR com a Daniela ou com um consultor de acreditação]**" → é a única marca de validação que sobra no texto, e ela não pode ir ao ar. A lista de 7 itens se apresenta como "pontos que aparecem com frequência" nas avaliações, sem fonte. → Correção, à escolha:
+   (a) validar a lista com a Daniela ou com um consultor de acreditação e tirar a marca. Se a Daniela validar, dá para atribuir a ela ("na experiência de operação de ouvidoria da Daniela Fantinati…"), sem dizer que a experiência é no setor de saúde (regra da marca.md);
+   (b) sem validação, tirar a marca e reescrever com linguagem cautelosa, sem atribuir a "ouvidorias e escritórios de qualidade". Sugestão: "Fora isso, vale se preparar para mostrar evidências como as abaixo. É uma lista de preparo, e não os requisitos oficiais de nenhuma acreditadora." Itens 1–7 mantidos, com a nota em itálico ao final.
+
+## Recomendadas
+
+1. **Imagem com dado pessoal.** `[IMAGEM: … | lp/assets/plataforma/feedback.png | …]` (critério 2): a tela mostra o nome e o telefone da Daniela. Recomendo trocar por uma tela real com dados fictícios ou com os dados mascarados. A decisão é da cliente. Não use mockup inventado.
+2. **RDC 36/2013, precisão da citação.** "(arts. 3º, 4º e 7º)": conferi na BVS. A definição do NSP está no **art. 3º, VIII** ("instância do serviço de saúde criada para promover e apoiar a implementação de ações voltadas à segurança do paciente"). A obrigação de constituir o NSP está no art. 4º, e a análise de incidentes e eventos adversos está entre as competências do art. 7º. A citação não está errada. Sugiro "(art. 3º, VIII; arts. 4º e 7º)". Sobre o art. 2º: o parágrafo único exclui consultórios individualizados, laboratórios clínicos e serviços móveis e de atenção domiciliar. "Com exceções como" está correto.
+3. **RN 323, art. 4º.** "enviado à ANS ao fim de cada ano civil (RN 323/2013, art. 4º)" → mais preciso: "art. 4º, VI e § 1º", porque o envio à ANS está no § 1º.
+4. **Manual OPSS 2026, nuance da fonte.** "reestrutura os requisitos com ênfase em análise de causas, gestão de riscos, desempenho e ciclos de melhoria contínua" → a matéria diz que os requisitos vão "desde aspectos transversais… até requisitos voltados à análise de causas, gestão de riscos, desempenho, maturidade operacional e ciclos de melhoria contínua". A matéria não fala em "ênfase". Sugestão: "inclui requisitos voltados à análise de causas…". Outro ponto: a matéria é de 2/12/2025 e **anuncia** o lançamento para 9/12/2025. "A ONA lançou… em dezembro de 2025" pode ficar, mas o ideal é confirmar no site da ONA. Se não der, escrever "com lançamento anunciado para 9 de dezembro de 2025". Por fim, "foco na jornada": a matéria fala em "experiência e segurança do paciente como eixo estruturante". Prefira esses termos.
+5. **Link da JCI.** A URL do artigo responde com 301 para `https://www.jointcommission.org/en/resources/news/2024/07/jci-publishes-8th-edition-of-international-accreditation-standards`. Atualizar para a URL final. O conteúdo (publicação em julho/2024, vigência em 1º/1/2025, capítulo PCC) foi confirmado por busca e por documentos da JCI.
+6. **FAQ "Qual o melhor sistema…"** (texto e schema): "plataforma… que atende hospitais, clínicas e operadoras" pode ser lido como "tem clientes de saúde", e não há cliente de saúde público. Sugestão: "feita para hospitais, clínicas e operadoras". Ajustar o `schema.json` junto.
+7. **schema.json.** `"datePublished": "PREENCHER_NA_PUBLICACAO"` precisa ser preenchido na publicação. De resto, o schema bate com o texto: headline, description, 7 itens do ItemList e as 8 perguntas e respostas do FAQ, idênticas.
+
+## Checklist
+
+- **Proibições absolutas:** OK. Sem ISO/SOC 2 e sem Google SSO; o login citado é Microsoft Active Directory. A IA aparece como "analisa e sugere", nunca "automaticamente". O exemplo de 184/200 = 92% está marcado como ilustrativo e a conta está certa. Não usa números do mock. Daniela: "primeira brasileira", sem ano, sem PUC, sem citação atribuída. Nenhum cliente citado, nenhum concorrente citado. Não promete conformidade; o FAQ diz que o software "não garante a acreditação".
+- **Produto:** OK. SLA, trilha, relatório em 1 clique, Qualidade Total, recorrência, AD, multiunidade, xls/ppt/BI, protocolo com token sem login, NPS/CSAT/CES, API, 30 minutos e 3 encontros de 1 h: tudo confere com `lp/saude/index.html` e `marca.md`. A ponte com segurança do paciente é descrita só como encaminhamento e permissões, sem prometer integração com Notivisa.
+- **SEO/GEO:** OK. A palavra-chave está no title, no H1, na Resposta rápida, no 1º parágrafo e no H2 "O que um sistema de ouvidoria hospitalar precisa ter?". Meta description com 143 caracteres. Resposta rápida, definição em negrito, 2 tabelas, checklist e FAQ com 8 perguntas. Links internos: 3 de blog (publicação conjunta aceita) + LP de saúde. 3 CTAs com UTM.
+- **Markdown (blog-src/README.md):** OK. Resposta rápida antes da introdução (aceito). CTAs topo e meio com a citação logo abaixo, cta-fim até o `---`, notas em itálico em parágrafo inteiro, `## Perguntas frequentes` + `###`, `*Sobre a S.E.R. Cliente:*`. O gerador aceita imagens em `lp/assets/...` (build.mjs, l. 122). `capa: ""` gera capa tipográfica, o que é válido. `meta_description` e `resumo` estão preenchidos.
+- **Texto:** OK. Português correto, frases curtas, siglas explicadas, o título cumpre o que promete e há avisos informativos nos temas regulatórios (prazos, LGPD, acreditação, tipos de instituição).
+- **Marcas `[A VERIFICAR]`/`[A VALIDAR]` remanescentes:** 1 (obrigatória 1).
+
+## Fontes verificadas
+- https://bvsms.saude.gov.br/bvs/saudelegis/ans/2013/res0323_03_04_2013.html — OK. Art. 3º, VI: até 7 dias úteis; até 30 dias úteis pactuados em caso excepcional e justificado. Art. 4º, VI e § 1º: relatório anual enviado à ANS ao fim do ano civil. Art. 9º: ouvidoria única de grupo econômico, com identificação da operadora pelo beneficiário.
+- https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html — OK. Art. 4º, § 1º: metodologia própria de resolutividade, com acompanhamento da Ouvidoria. Art. 16, § 1º, I e III: Ouvidoria como 2ª instância e reanálise em até 7 dias úteis. Art. 28: revoga só a RN 395/2016 e o § 1º do art. 92 da RN 489/2022, **não revoga a RN 323**. Art. 29: vigência em 1º/7/2025.
+- https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2013/rdc0036_25_07_2013.html — OK, com ajuste de precisão (recomendada 2). Definição do NSP no art. 3º, VIII. Constituição no art. 4º, competências no art. 7º, abrangência e exclusões no art. 2º.
+- https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm — OK. Art. 16: 30 dias, prorrogáveis uma única vez por igual período, de forma justificada. Art. 1º, § 3º: aplicação subsidiária a serviço público prestado por particular.
+- https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm — OK. Art. 5º, II: dado referente à saúde é dado pessoal sensível. Art. 11: hipóteses restritas.
+- https://medicinasa.com.br/manual-opss-2026/ — OK, com nuance (recomendada 4). A data de 2/12/2025 confere, assim como a rede assistencial e a rede corporativa.
+- https://jointcommissioninternational.org/resources/news/2024/07/jci-publishes-8th-edition-of-international-accreditation-standards — redireciona (301) para jointcommission.org (recomendada 5). O conteúdo foi confirmado por busca.
