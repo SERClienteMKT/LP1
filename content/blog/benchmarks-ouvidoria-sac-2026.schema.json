@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sercliente.com/#organization",
+      "name": "S.E.R. Cliente",
+      "url": "https://www.sercliente.com",
+      "logo": "https://www.sercliente.com/lp/assets/brand/ser-cliente-logo.png",
+      "description": "Plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati.",
+      "founder": { "@id": "https://www.sercliente.com/#daniela-fantinati" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sercliente.com/#daniela-fantinati",
+      "name": "Daniela Fantinati",
+      "jobTitle": "Fundadora e CEO",
+      "worksFor": { "@id": "https://www.sercliente.com/#organization" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.sercliente.com/blog/benchmarks-ouvidoria-sac-2026/#article",
+      "headline": "Benchmarks de ouvidoria e SAC no Brasil em 2026: prazo de resposta e índice de solução por setor",
+      "description": "Índice de solução, prazo médio de resposta e reclamações por cliente com dados oficiais: Consumidor.gov.br, ANAC, ANS e ouvidorias. Compare o seu.",
+      "inLanguage": "pt-BR",
+      "mainEntityOfPage": "https://www.sercliente.com/blog/benchmarks-ouvidoria-sac-2026/",
+      "image": "https://www.sercliente.com/lp/assets/plataforma/dashboard.png",
+      "author": { "@id": "https://www.sercliente.com/#organization" },
+      "publisher": { "@id": "https://www.sercliente.com/#organization" },
+      "datePublished": "PREENCHER_NA_PUBLICACAO",
+      "dateModified": "2026-12-14",
+      "keywords": "índice de solução de reclamações, benchmark de atendimento ao cliente, benchmark de ouvidoria, prazo médio de resposta consumidor.gov.br, índice de solução consumidor.gov.br, reclamações por 100 mil passageiros, prazo de resposta do SAC, resolutividade"
+    },
+    {
+      "@type": "HowTo",
+      "name": "Como comparar sua ouvidoria ou SAC com o mercado",
+      "inLanguage": "pt-BR",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Escolha a fonte do seu setor", "text": "Escolha a fonte do seu setor na tabela-mestra e anote período e metodologia." },
+        { "@type": "HowToStep", "position": 2, "name": "Recalcule o seu número com a mesma régua", "text": "Use o mesmo tipo de dia, a mesma definição de \"resolvida\" e a mesma medida (média ou mediana)." },
+        { "@type": "HowToStep", "position": 3, "name": "Normalize o volume", "text": "Normalize por mil clientes, por 100 mil passageiros, por mil beneficiários ou por matrículas." },
+        { "@type": "HowToStep", "position": 4, "name": "Olhe os 4 números juntos, pelo Método S.E.R.", "text": "Saber (volume normalizado), Entender (índice de solução e causa-raiz do que não se resolve), Resolver e Responder (prazo e satisfação após a resolução)." },
+        { "@type": "HowToStep", "position": 5, "name": "Defina a meta", "text": "Defina a meta entre o seu histórico e a referência externa, por tipo e criticidade da manifestação." },
+        { "@type": "HowToStep", "position": 6, "name": "Leve a comparação ao relatório de ouvidoria", "text": "Inclua a comparação na seção de desempenho do relatório de ouvidoria." },
+        { "@type": "HowToStep", "position": 7, "name": "Revise todo ano", "text": "Revise quando saírem os novos boletins da Senacon e da ANAC." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é índice de solução de reclamações?",
+          "acceptedAnswer": { "@type": "Answer", "text": "É o percentual das reclamações finalizadas que foram consideradas resolvidas num período. A definição de \"resolvida\" muda entre plataformas. Por isso, só compare com um número calculado do mesmo jeito." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é um bom índice de solução?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Não existe número universal. Como referência pública, o Consumidor.gov.br ficou em 81,43% em 2025 e a aviação em 82,8% (ANAC), ambos com reclamações que, em geral, já passaram pelo SAC. Compare com o seu histórico e com a fonte do seu setor." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o prazo médio de resposta das empresas no Consumidor.gov.br?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Foram 6 dias em 2025, segundo dados da Senacon analisados pela Consumidor Moderno. No início da série, em 2021, eram 7 dias." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o prazo de resposta do SAC por lei?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Pelo Decreto nº 13.135/2026, que revogou o Decreto nº 11.034/2022, demandas não urgentes devem ser respondidas em até 7 dias corridos, contados do registro (art. 21). Demandas urgentes exigem atendimento imediato. Conteúdo informativo: confirme os requisitos com a norma vigente e a assessoria jurídica da instituição." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o prazo de resposta da ouvidoria pública?",
+          "acceptedAnswer": { "@type": "Answer", "text": "São 30 dias, prorrogáveis uma única vez por igual período, de forma justificada (Lei nº 13.460/2017, art. 16). Ouvidorias organizadas respondem antes: a da UFMG ficou em cerca de 22 dias em 2025." }
+        },
+        {
+          "@type": "Question",
+          "name": "O índice de solução do Consumidor.gov.br é confiável?",
+          "acceptedAnswer": { "@type": "Answer", "text": "É útil para ver tendência, mas tem limites. Reclamações finalizadas sem avaliação do consumidor entram no cálculo, e o Procon-MG contestou essa metodologia em 2024. Leia o índice sempre junto com a satisfação e o prazo." }
+        },
+        {
+          "@type": "Question",
+          "name": "Como a ANAC mede reclamações das companhias aéreas?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Por reclamações a cada 100 mil passageiros, além de índice de solução, satisfação (de 1 a 5) e tempo médio de resposta. Desde abril de 2026, o canal oficial é o Anac Passageiro, com prazo de até 10 dias para a companhia responder." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre índice de solução e resolutividade percebida?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O índice de solução é a visão da plataforma ou da empresa. A resolutividade percebida é o cliente dizendo \"sim, meu problema foi resolvido\". A distância entre os dois é um dos dados mais reveladores do relatório." }
+        }
+      ]
+    }
+  ]
+}

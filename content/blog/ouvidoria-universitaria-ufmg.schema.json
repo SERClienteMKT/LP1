@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sercliente.com/#organization",
+      "name": "S.E.R. Cliente",
+      "url": "https://www.sercliente.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.sercliente.com/lp/assets/brand/ser-cliente-logo.png"
+      },
+      "description": "A S.E.R. Cliente é uma plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati.",
+      "founder": { "@id": "https://www.sercliente.com/#daniela-fantinati" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sercliente.com/#daniela-fantinati",
+      "name": "Daniela Fantinati",
+      "jobTitle": "Fundadora e CEO",
+      "worksFor": { "@id": "https://www.sercliente.com/#organization" },
+      "description": "Mais de 20 anos conectando estratégia, cultura e resultados em Experiência do Cliente, com trajetória nos setores governamental, educação, óleo & gás e aviação civil, liderando ouvidoria, sucesso do cliente e estratégias de CX. Primeira brasileira reconhecida como CX Professional of the Year pela Centricity World Series.",
+      "knowsAbout": ["Ouvidoria", "Experiência do Cliente", "Gestão de feedbacks"]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.sercliente.com/blog/ouvidoria-universitaria-ufmg/#article",
+      "headline": "Mais manifestações, mesma equipe, prazo menor: o que a ouvidoria da UFMG ensina às universidades",
+      "alternativeHeadline": "Boas práticas de ouvidoria universitária: o caso UFMG",
+      "description": "Demanda +39%, mesma equipe e prazo menor: veja os números do relatório 2025 da Ouvidoria da UFMG e 6 boas práticas que valem para qualquer universidade.",
+      "image": "https://www.sercliente.com/lp/assets/plataforma/dashboard.png",
+      "inLanguage": "pt-BR",
+      "keywords": "boas práticas de ouvidoria universitária, ouvidoria da UFMG, relatório de ouvidoria universitária, satisfação com a ouvidoria, tempo médio de resposta da ouvidoria, aumento de manifestações na ouvidoria, ouvidoria e CPA, transparência ativa",
+      "articleSection": "Ouvidoria",
+      "author": { "@id": "https://www.sercliente.com/#daniela-fantinati" },
+      "publisher": { "@id": "https://www.sercliente.com/#organization" },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.sercliente.com/blog/ouvidoria-universitaria-ufmg/"
+      },
+      "mentions": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidade Federal de Minas Gerais (UFMG)",
+          "url": "https://www.ufmg.br"
+        }
+      ],
+      "citation": [
+        "https://www.ufmg.br/dgi/wp-content/uploads/2026/03/Relatorio-2025-Ouvidoria-Geral-da-UFMG.docx.pdf",
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.861.htm",
+        "https://consumidormoderno.com.br/consumidor-gov-reclamacoes-cinco-anos/",
+        "https://www.gov.br/pt-br/servicos/protocolar-reclamacao-representacao-contra-instituicao-de-educacao-superior-ies"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.sercliente.com/blog/ouvidoria-universitaria-ufmg/#boas-praticas",
+      "name": "6 boas práticas de ouvidoria universitária que o caso UFMG sustenta",
+      "numberOfItems": 6,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Ler o volume junto com satisfação e prazo, nunca sozinho." },
+        { "@type": "ListItem", "position": 2, "name": "Comparar-se com uma régua externa e com a própria série histórica." },
+        { "@type": "ListItem", "position": 3, "name": "Declarar corte de data e regra de cálculo de cada indicador." },
+        { "@type": "ListItem", "position": 4, "name": "Priorizar a resolutividade e gerenciar o prazo por tipo e criticidade." },
+        { "@type": "ListItem", "position": 5, "name": "Praticar a transparência ativa para reduzir a demanda repetitiva." },
+        { "@type": "ListItem", "position": 6, "name": "Publicar um relatório anual comparável, com o que mudou por causa das manifestações." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sercliente.com/blog/ouvidoria-universitaria-ufmg/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é ouvidoria universitária?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ouvidoria universitária é o canal institucional em que alunos, docentes, servidores e a comunidade externa registram reclamações, sugestões, elogios, solicitações e denúncias e recebem uma resposta. Bem estruturada, mostra onde a experiência acadêmica falha e alimenta a autoavaliação institucional."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Aumento de manifestações na ouvidoria é sinal de problema?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Na UFMG, as manifestações cresceram 39% em 2025, e a satisfação ficou 12,58 pontos percentuais acima da média federal. Volume só se interpreta junto com satisfação, prazo e recorrência por tema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o prazo de resposta da ouvidoria de uma universidade federal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O art. 16 da Lei 13.460/2017 fixa 30 dias para a decisão final ao usuário, prorrogáveis uma única vez, de forma justificada, por igual período. Na UFMG, o tempo médio caiu de 22,8 dias em 2024, ano de greve, para 21,7 dias em 2025."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre ouvidoria e SIC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A ouvidoria trata manifestações sobre o serviço: reclamação, sugestão, elogio, denúncia e solicitação. O SIC (Serviço de Informação ao Cidadão) responde a pedidos de acesso à informação pela Lei de Acesso à Informação, com prazo medido à parte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como medir a satisfação com a ouvidoria?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Com uma pergunta curta enviada após a resposta final, sobre a resposta e sobre se a demanda foi resolvida. Compare com a própria série histórica e, se houver, com uma média de referência."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A ouvidoria conta na avaliação do MEC e na CPA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os dados da ouvidoria são uma das evidências possíveis. A CPA, obrigatória em toda IES pela Lei 10.861/2004, coordena a autoavaliação, e o instrumento de avaliação externa do INEP avalia a comunicação da IES com a comunidade. Confirme os requisitos no instrumento vigente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde o aluno pode reclamar de uma faculdade além da ouvidoria?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O gov.br recomenda procurar primeiro a própria instituição. Se não resolver, há o serviço de reclamação e representação contra IES junto à Secretaria de Regulação e Supervisão da Educação Superior (Seres) do MEC."
+          }
+        }
+      ]
+    }
+  ]
+}

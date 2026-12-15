@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sercliente.com/#organization",
+      "name": "S.E.R. Cliente",
+      "url": "https://www.sercliente.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.sercliente.com/lp/assets/brand/ser-cliente-logo.png"
+      },
+      "description": "A S.E.R. Cliente é uma plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati.",
+      "founder": { "@id": "https://www.sercliente.com/#daniela-fantinati" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sercliente.com/#daniela-fantinati",
+      "name": "Daniela Fantinati",
+      "jobTitle": "Fundadora e CEO",
+      "worksFor": { "@id": "https://www.sercliente.com/#organization" },
+      "description": "Mais de 20 anos conectando estratégia, cultura e resultados em Experiência do Cliente, com trajetória nos setores governamental, educação, óleo & gás e aviação civil. Primeira brasileira reconhecida como CX Professional of the Year pela Centricity World Series."
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.sercliente.com/blog/ia-no-atendimento-casos-reais/#article",
+      "headline": "IA no Atendimento ao Cliente: 6 Casos Reais e Lições",
+      "description": "IA no atendimento ao cliente em 6 casos reais (Klarna, Air Canada, DPD e mais): o que funcionou, o que falhou e as lições para ouvidoria e CX.",
+      "inLanguage": "pt-BR",
+      "keywords": "IA no atendimento ao cliente, casos de IA no atendimento ao cliente, riscos da IA no atendimento ao cliente, chatbot responsabilidade da empresa, atendimento humano x IA, caso Air Canada chatbot, Klarna IA atendimento",
+      "articleSection": "IA aplicada a CX",
+      "image": "https://www.sercliente.com/lp/assets/plataforma/dashboard.png",
+      "author": { "@id": "https://www.sercliente.com/#daniela-fantinati" },
+      "publisher": { "@id": "https://www.sercliente.com/#organization" },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.sercliente.com/blog/ia-no-atendimento-casos-reais/"
+      },
+      "mentions": [
+        { "@type": "Organization", "name": "Octopus Energy" },
+        { "@type": "Organization", "name": "Klarna" },
+        { "@type": "Organization", "name": "Commonwealth Bank of Australia" },
+        { "@type": "Organization", "name": "DPD" },
+        { "@type": "Organization", "name": "Cursor" },
+        { "@type": "Organization", "name": "Air Canada" }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.sercliente.com/blog/ia-no-atendimento-casos-reais/#casos",
+      "name": "6 casos reais de IA no atendimento ao cliente",
+      "numberOfItems": 6,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Octopus Energy (2026): IA só em e-mails de rotina, com caminho para um humano" },
+        { "@type": "ListItem", "position": 2, "name": "Klarna (2024–2025): assistente em dois terços dos chats e, depois, reequilíbrio com humano garantido" },
+        { "@type": "ListItem", "position": 3, "name": "Commonwealth Bank of Australia (2025): 45 demissões revertidas" },
+        { "@type": "ListItem", "position": 4, "name": "DPD (2024): bot sai do roteiro após atualização de sistema" },
+        { "@type": "ListItem", "position": 5, "name": "Cursor (2025): bot de suporte cita política inexistente" },
+        { "@type": "ListItem", "position": 6, "name": "Air Canada (2024): empresa condenada por regra de reembolso informada pelo chatbot" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sercliente.com/blog/ia-no-atendimento-casos-reais/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é IA no atendimento ao cliente?",
+          "acceptedAnswer": { "@type": "Answer", "text": "É o uso de modelos de linguagem e automação para responder, triar ou apoiar o atendimento. A IA pode falar direto com o cliente (chatbot, e-mail, voz) ou apoiar o atendente nos bastidores, analisando e sugerindo respostas." }
+        },
+        {
+          "@type": "Question",
+          "name": "A IA vai substituir o atendimento humano?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Os casos apontam para um modelo híbrido: IA na rotina, gente no que é complexo ou sensível. A Klarna reequilibrou o modelo e garante um humano a quem pedir. A Gartner previu que metade das empresas que planejavam cortar fortemente o atendimento por causa da IA vai abandonar esses planos até 2027. É previsão, não resultado medido." }
+        },
+        {
+          "@type": "Question",
+          "name": "A empresa é responsável pelo que o chatbot diz?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No caso Air Canada (Canadá, 2024), sim: um tribunal de pequenas causas tratou o bot como parte do site e condenou a empresa. No Brasil, o ponto de partida é o Código de Defesa do Consumidor, cujo art. 14 trata da responsabilidade do fornecedor de serviços, inclusive por informações inadequadas. Conteúdo informativo: confirme com a assessoria jurídica." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais os principais riscos da IA no atendimento ao cliente?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Inventar regra que não existe (Cursor, Air Canada), sair do roteiro depois de uma mudança (DPD) e perder qualidade quando o critério é só custo (Klarna). Os três se reduzem com base oficial, revisão humana do que é crítico e teste antes de mudar o canal." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais empresas voltaram atrás no uso de IA no atendimento?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O Commonwealth Bank of Australia reverteu, em 2025, a demissão de 45 pessoas que seriam substituídas por um chatbot de IA. A Klarna reequilibrou o modelo: manteve a IA e passou a garantir que o cliente sempre possa falar com um humano." }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais exemplos de IA no atendimento deram certo?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O teste da Octopus Energy em 2026, com escopo restrito a e-mails de rotina e CSAT de 76% contra 72% dos humanos, segundo a empresa. E o primeiro mês da Klarna em 2024, com queda de 25% no recontato, também em números divulgados pela própria empresa." }
+        },
+        {
+          "@type": "Question",
+          "name": "O cliente precisa saber que está falando com uma IA?",
+          "acceptedAnswer": { "@type": "Answer", "text": "É recomendável. Foi a correção que a Cursor adotou depois do caso de 2025: rotular as respostas de IA no suporte. Transparência reduz o dano quando a IA erra e preserva a confiança no canal." }
+        },
+        {
+          "@type": "Question",
+          "name": "Como usar IA na ouvidoria com segurança?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Use IA que analisa e sugere, com revisão humana de tudo que envolve política, prazo ou dinheiro. Separe as manifestações por criticidade, garanta caminho para uma pessoa e guarde a trilha de auditoria." }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sercliente.com/#organization",
+      "name": "S.E.R. Cliente",
+      "url": "https://www.sercliente.com/",
+      "logo": "https://www.sercliente.com/lp/assets/brand/ser-cliente-logo.png",
+      "description": "Plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati.",
+      "founder": { "@id": "https://www.sercliente.com/#daniela-fantinati" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sercliente.com/#daniela-fantinati",
+      "name": "Daniela Fantinati",
+      "jobTitle": "Fundadora e CEO",
+      "worksFor": { "@id": "https://www.sercliente.com/#organization" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.sercliente.com/blog/ouvidoria-hospitalar-gestao-de-risco/#article",
+      "headline": "Ouvidoria Hospitalar e Gestão de Risco: Lições de Vanderbilt",
+      "alternativeHeadline": "Reclamação de paciente ajuda a prever processo: o estudo de Vanderbilt e a ouvidoria hospitalar como gestão de risco",
+      "description": "Estudo de Vanderbilt: 10% dos médicos geraram 50% das queixas, e a queixa ajudou a prever processos. Veja como a ouvidoria hospitalar vira gestão de risco.",
+      "inLanguage": "pt-BR",
+      "mainEntityOfPage": "https://www.sercliente.com/blog/ouvidoria-hospitalar-gestao-de-risco/",
+      "author": { "@id": "https://www.sercliente.com/#organization" },
+      "publisher": { "@id": "https://www.sercliente.com/#organization" },
+      "datePublished": "PREENCHER_NA_PUBLICACAO",
+      "dateModified": "2026-12-14",
+      "keywords": "ouvidoria hospitalar e gestão de risco, reclamações de pacientes, reclamações de pacientes e processos judiciais, estudo de Vanderbilt reclamações, ouvidoria e segurança do paciente, risco jurídico hospitalar, concentração de reclamações por profissional, HCAHPS, ouvidoria consultiva",
+      "about": [
+        { "@type": "Thing", "name": "Ouvidoria hospitalar" },
+        { "@type": "Thing", "name": "Gestão de risco hospitalar" },
+        { "@type": "Thing", "name": "Reclamações de pacientes" }
+      ],
+      "citation": [
+        {
+          "@type": "ScholarlyArticle",
+          "name": "Hickson et al. JAMA 2002;287(22):2951-7",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12052124/",
+          "datePublished": "2002-06"
+        },
+        "https://news.vumc.org/reporter-archive/vanderbilt-team-outlines-malpractice-risk-in-jama/",
+        "https://www.rededorsaoluiz.com.br/sustentabilidade-2023/capital-social-e-de-relacionamento/nossos-pacientes/index.html",
+        "https://hcahpsonline.org/en/hcahps-and-hospital-vbp/",
+        "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+        "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-centro-oeste/hu-ufgd/acesso-a-informacao/pops-protocolos-e-processos/gad/pgr-stgq-001-programa-de-gerencimento-de-riscos-assistenciais-2025-2027-v-1.pdf"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.sercliente.com/blog/ouvidoria-hospitalar-gestao-de-risco/#passos",
+      "name": "Como levar o argumento da ouvidoria como gestão de risco à diretoria e ao jurídico em 5 passos",
+      "description": "Roteiro para usar as manifestações de pacientes como dado de risco e levar o tema ao comitê de qualidade e riscos do hospital.",
+      "inLanguage": "pt-BR",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Levante 12 meses de manifestações", "text": "Levante 12 meses de manifestações e marque as que têm algum sinal de risco: concentração, reincidência, relato de dano, menção a advogado ou imprensa, falha de comunicação ou cobrança contestada." },
+        { "@type": "HowToStep", "position": 2, "name": "Meça a concentração", "text": "Pergunte que percentual das reclamações vem dos 10% de profissionais, unidades ou temas com mais registros. É uma pergunta inspirada no estudo de Vanderbilt, não um benchmark para comparar." },
+        { "@type": "HowToStep", "position": 3, "name": "Cruze com o jurídico e a qualidade", "text": "Verifique quantos processos ou incidentes dos últimos anos tiveram manifestação prévia na ouvidoria. O objetivo é conhecer o próprio histórico, não provar uma tese." },
+        { "@type": "HowToStep", "position": 4, "name": "Leve um relatório de uma página ao comitê de riscos", "text": "Apresente concentração, recorrência, casos com relato de dano, tempo até a primeira resposta nos casos críticos e ações em curso." },
+        { "@type": "HowToStep", "position": 5, "name": "Pactue a rotina", "text": "Garanta à ouvidoria assento no comitê de qualidade e riscos, com fluxo formal de encaminhamento." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sercliente.com/blog/ouvidoria-hospitalar-gestao-de-risco/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Reclamação de paciente pode virar processo judicial?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Pode. O estudo de Vanderbilt (JAMA, 2002) mostrou que reclamações espontâneas, junto com volume clínico e especialidade cirúrgica, ajudavam a prever processos por erro médico. É associação, não causa: nem toda reclamação vira processo." }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é o estudo de Vanderbilt sobre reclamações de pacientes?",
+          "acceptedAnswer": { "@type": "Answer", "text": "É a pesquisa de Hickson e colegas, publicada no JAMA em junho de 2002, que cruzou seis anos de reclamações e dados de gestão de risco de 645 médicos. O estudo encontrou que 10% dos médicos geravam 50% das reclamações e 6% respondiam por cerca de 40% das ações." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a relação entre ouvidoria hospitalar e gestão de risco?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A ouvidoria recebe sinais antes de outras áreas: relatos de dano, falhas de comunicação e reincidência. Classificados e cruzados por unidade, tema e profissional, esses dados alimentam o mapa de riscos, a segurança do paciente e o jurídico." }
+        },
+        {
+          "@type": "Question",
+          "name": "A ouvidoria deve encaminhar casos ao Núcleo de Segurança do Paciente?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sim, quando a manifestação descreve um possível incidente assistencial. O encaminhamento precisa de prazo e trilha próprios, e a resposta ao paciente segue em paralelo." }
+        },
+        {
+          "@type": "Question",
+          "name": "Como analisar reclamações por médico sem criar perseguição?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Use o dado como ponto de partida para uma conversa reservada e de apoio. Considere volume de atendimentos e especialidade, restrinja o acesso por perfil e defina a política com a diretoria médica, o jurídico e o encarregado de dados." }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é HCAHPS?",
+          "acceptedAnswer": { "@type": "Answer", "text": "É a pesquisa padronizada de experiência do paciente internado usada pelo CMS nos Estados Unidos. Suas dimensões entram no programa Hospital Value-Based Purchasing, que influencia o pagamento aos hospitais." }
+        },
+        {
+          "@type": "Question",
+          "name": "Ouvidoria reduz processos?",
+          "acceptedAnswer": { "@type": "Answer", "text": "O estudo de Vanderbilt não mediu isso. Ele mostra que reclamações sinalizam risco. Usar esse sinal para agir antes é uma decisão de gestão, sem garantia de resultado." }
+        },
+        {
+          "@type": "Question",
+          "name": "O que o sistema de ouvidoria precisa mostrar para usar as reclamações na gestão de risco?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Precisa mostrar onde as reclamações se concentram (unidade, tema e envolvidos), alertar a recorrência, encaminhar o possível incidente ao NSP com acesso restrito e guardar a trilha de quem consultou cada caso. Os critérios completos de escolha estão no artigo sobre o que pedir a um sistema de ouvidoria hospitalar." }
+        }
+      ]
+    }
+  ]
+}

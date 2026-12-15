@@ -18,7 +18,7 @@ const pi = args.indexOf('--publicar');
 const dataPub = pi >= 0 ? args[pi + 1] : '';
 if (pi >= 0 && !/^\d{4}-\d{2}-\d{2}$/.test(dataPub || '')) { console.error('Use --publicar AAAA-MM-DD'); process.exit(1); }
 
-let slugs = args.filter((a, i) => !a.startsWith('--') && i !== pi + 1);
+let slugs = args.filter((a, i) => !a.startsWith('--') && (pi < 0 || i !== pi + 1));
 if (args.includes('--todos')) slugs = fs.readdirSync(SRC).filter(s => {
   const f = path.join(SRC, s, 'artigo.md');
   return fs.existsSync(f) && /^status:\s*(pronto|revisado)\s*$/m.test(fs.readFileSync(f, 'utf8'));
@@ -39,12 +39,12 @@ for (const slug of slugs) {
   const fm = {};
   for (const line of m[1].split('\n')) {
     const k = line.match(/^([a-zA-Z_]+):\s*(.*)$/);
-    if (k) fm[k[1]] = k[2].replace(/^"(.*)"$/, '$1').trim();
+    if (k) fm[k[1]] = k[2].replace(/^("[^"]*")\s+#.*$/, '$1').trim().replace(/^"(.*)"$/, '$1').trim();
   }
   const out = [
     `titulo: ${q(fm.titulo)}`,
     `resumo: ${q(fm.resumo)}`,
-    `pilar: ${fm.pilar || 'ouvidoria'}`,
+    `pilar: ${({ 'metricas-cx': 'metricas', universidades: 'educacao' })[fm.pilar] || fm.pilar || 'ouvidoria'}`,
     `autor: ${q(fm.autor || 'Equipe S.E.R. Cliente')}`,
     `capa: ${q(fm.capa)}`,
     `publicado_em: ${q(dataPub || fm.publicado_em || '')}`,
@@ -54,7 +54,7 @@ for (const slug of slugs) {
     ...SEO.map(k => `  ${k}: ${q(fm[k])}`),
   ];
   // corpo sem o H1 (o painel usa o campo "titulo")
-  const body = m[2].replace(/^\s*# .*\n+/, '');
+  const body = m[2].replace(/^# .*\n+/m, '');
   fs.writeFileSync(path.join(DEST, `${slug}.md`), `---\n${out.join('\n')}\n---\n\n${body.replace(/^\n+/, '')}`);
   const schema = path.join(SRC, slug, 'schema.json');
   if (fs.existsSync(schema)) fs.copyFileSync(schema, path.join(DEST, `${slug}.schema.json`));
