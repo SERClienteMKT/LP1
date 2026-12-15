@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sercliente.com/#organization",
+      "name": "S.E.R. Cliente",
+      "url": "https://www.sercliente.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.sercliente.com/lp/assets/brand/ser-cliente-logo.png"
+      },
+      "description": "A S.E.R. Cliente é uma plataforma brasileira de gestão de feedbacks e ouvidoria com IA, fundada por Daniela Fantinati.",
+      "founder": { "@id": "https://www.sercliente.com/#daniela-fantinati" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.sercliente.com/#daniela-fantinati",
+      "name": "Daniela Fantinati",
+      "jobTitle": "Fundadora e CEO",
+      "worksFor": { "@id": "https://www.sercliente.com/#organization" },
+      "description": "Mais de 20 anos conectando estratégia, cultura e resultados em Experiência do Cliente, com trajetória nos setores governamental, educação, óleo & gás e aviação civil. Primeira brasileira reconhecida como CX Professional of the Year pela Centricity World Series.",
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Columbia Business School" }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.sercliente.com/blog/reclamacoes-companhias-aereas-anac/#article",
+      "headline": "Reclamações de Companhias Aéreas na ANAC: Gol 2022–2025",
+      "alternativeHeadline": "Gol cortou pela metade as reclamações por passageiro entre 2022 e 2025: o que os dados da ANAC ensinam sobre medir atendimento",
+      "description": "Reclamações de companhias aéreas na ANAC: de 2022 a 2025, a Gol caiu de 107,9 para 51 por 100 mil passageiros; o prazo subiu em 2025. Veja 4 indicadores.",
+      "inLanguage": "pt-BR",
+      "keywords": "reclamações companhias aéreas ANAC, boletim Anac consumidor 2025, Anac Passageiro, índice de reclamações por 100 mil passageiros, ranking de reclamações de companhias aéreas, índice de solução, tempo médio de resposta, consumidor.gov.br companhias aéreas",
+      "articleSection": "Ouvidoria",
+      "image": "https://www.sercliente.com/lp/assets/plataforma/dashboard.png",
+      "author": { "@id": "https://www.sercliente.com/#daniela-fantinati" },
+      "publisher": { "@id": "https://www.sercliente.com/#organization" },
+      "datePublished": "PREENCHER_NA_PUBLICACAO",
+      "dateModified": "2026-12-14",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.sercliente.com/blog/reclamacoes-companhias-aereas-anac/"
+      },
+      "about": [
+        { "@type": "GovernmentOrganization", "name": "Agência Nacional de Aviação Civil (ANAC)" },
+        { "@type": "Thing", "name": "Índice de reclamações por 100 mil passageiros" }
+      ],
+      "mentions": [
+        { "@type": "Organization", "name": "Gol" },
+        { "@type": "CreativeWork", "name": "Boletim Anac Consumidor 2025", "url": "https://www.gov.br/anac/pt-br/canais_atendimento/consumidor/boletins/2025/boletim-anac-consumidor-2025.pdf" },
+        { "@type": "WebSite", "name": "consumidor.gov.br" },
+        { "@type": "WebSite", "name": "Anac Passageiro" }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.sercliente.com/blog/reclamacoes-companhias-aereas-anac/#painel",
+      "name": "Como montar seu painel de atendimento no padrão do regulador",
+      "description": "Oito passos para acompanhar volume normalizado, índice de solução, satisfação e prazo de resposta juntos.",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "text": "Escolha o denominador (passageiros, veículos, atendimentos, matrículas) e não troque no meio da série." },
+        { "@type": "HowToStep", "position": 2, "text": "Calcule reclamações por mil ou por 100 mil usuários todo mês." },
+        { "@type": "HowToStep", "position": 3, "text": "Meça o índice de solução pela avaliação do cliente, não pelo status interno." },
+        { "@type": "HowToStep", "position": 4, "text": "Colete a satisfação após a resolução." },
+        { "@type": "HowToStep", "position": 5, "text": "Reporte o prazo em mediana e percentil 90, além da média." },
+        { "@type": "HowToStep", "position": 6, "text": "Quebre os quatro indicadores por tema e por unidade." },
+        { "@type": "HowToStep", "position": 7, "text": "Defina SLA interno abaixo do prazo do regulador." },
+        { "@type": "HowToStep", "position": 8, "text": "Apresente os quatro juntos, com tendência de 12 meses e uma nota de método." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.sercliente.com/blog/reclamacoes-companhias-aereas-anac/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como reclamar de uma companhia aérea na ANAC?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Primeiro nos canais da própria empresa. Se não resolver, na plataforma Anac Passageiro, canal oficial desde abril de 2026. A reclamação vai para a empresa, que responde direto ao passageiro." }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é a Anac Passageiro?",
+          "acceptedAnswer": { "@type": "Answer", "text": "É a plataforma oficial da ANAC para registrar reclamações contra companhias aéreas, lançada em abril de 2026. Desde então, é nela que as companhias aéreas têm a obrigatoriedade de resposta. Ela também tem um painel público com indicadores por companhia, período e temas mais frequentes." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual o prazo para a companhia aérea responder uma reclamação na ANAC?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Até 10 dias corridos para analisar e responder, segundo a página oficial do serviço no gov.br. Depois da resposta, o passageiro tem até 30 dias para avaliar se o problema foi resolvido." }
+        },
+        {
+          "@type": "Question",
+          "name": "A ANAC resolve a reclamação do passageiro?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Não. A agência não intermedeia casos individuais. Ela monitora as reclamações em âmbito coletivo e usa os dados na regulação e na fiscalização." }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é o índice de reclamações por 100 mil passageiros?",
+          "acceptedAnswer": { "@type": "Answer", "text": "É o número de reclamações no período dividido pelos passageiros transportados, vezes 100 mil. Serve para comparar empresas de tamanhos diferentes. Em 2025, a média geral do setor aéreo, incluindo as estrangeiras, foi 75,6, e a das companhias brasileiras, 73,2 (Boletim Anac Consumidor 2025)." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual companhia aérea tem menos reclamações?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Depende do ano, do canal e do indicador: uma empresa pode ter volume baixo por passageiro e prazo de resposta acima da média. Em 2025, a Gol registrou 51,0 reclamações por 100 mil passageiros no consumidor.gov.br, abaixo da média das companhias brasileiras (73,2). Para dados atuais, consulte o painel da Anac Passageiro." }
+        },
+        {
+          "@type": "Question",
+          "name": "Ainda posso reclamar de companhia aérea no consumidor.gov.br?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Desde abril de 2026, a obrigatoriedade de resposta das companhias aéreas está na Anac Passageiro (TMC, 14/04/2026). Para reclamar de companhia aérea, o canal indicado pela ANAC é a Anac Passageiro." }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é um bom índice de solução de reclamações?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Não há número universal. Como referência, o consumidor.gov.br fechou 2025 com 81,43%, e as companhias aéreas, com 82,8%. Compare com o seu histórico e com o seu setor." }
+        }
+      ]
+    }
+  ]
+}
